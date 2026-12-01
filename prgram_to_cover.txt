@@ -1,0 +1,11 @@
+linked list 1 program,
+5 string based or something similar to that question 
+friend function 
+lambda expression 
+base class and memory 
+
+free and malloc
+virtul destuctor 
+const int,int cont , const int cost diff
+
+10 puzzels ->from chat gpt 
